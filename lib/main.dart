@@ -6,7 +6,7 @@ import 'services/chat_service.dart';
 import 'models/local_response.dart';
 import 'config/env.dart';
 
-void main() {
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // Initialize OpenAI - Replace with your API key
   OpenAI.apiKey = Environment.openAiKey;
@@ -18,7 +18,7 @@ void main() {
       patterns: ['hello', 'hi', 'hey'],
       keywords: ['hello', 'hi', 'hey'],
       intent: 'greeting',
-      response: 'Hello! 👋 Welcome to RTW, How can I help you today?',
+      response: 'Hello! I am Kalki. Welcome to RTW, How can I help you today?',
       suggestions: ['Tell me about your services', 'I need help', 'How does this work?'],
     ),
     LocalResponse(
